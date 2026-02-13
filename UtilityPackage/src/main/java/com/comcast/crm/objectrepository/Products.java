@@ -22,5 +22,7 @@ public class Products {
 	@FindBy(xpath="//img[contains(@alt,'Create Product')]")
 	private WebElement addproductlink;
 	
+	@FindBy(name="search")
+	private WebElement search;
 
 }
