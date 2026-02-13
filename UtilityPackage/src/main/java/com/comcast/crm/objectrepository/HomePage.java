@@ -15,6 +15,14 @@ public class HomePage {
 	@FindBy(linkText="Contacts")
 	private WebElement contactLink;
 	
+	@FindBy(xpath = "//a[text()='Products']")
+	private WebElement productlink;
+	
+	public WebElement getProductlink() {
+		return productlink;
+	}
+
+
 	@FindBy(linkText="More")
 	private WebElement MoreLink;
 
